@@ -25,7 +25,7 @@ python -m pip install -r requirements.txt
 
 ## Inference
 
-The inference scripts run on Amide and Bioheart. The repository also includes RALPS data, pretrained weights and reference results under the dataset key `benchmark`.
+This release includes data, pretrained weights and inference scripts for Amide and Bioheart. The [previous release with all three datasets](https://github.com/sanjaymar/MABAmetab/tree/1dab674107d0c73d33257963278e28008f6a5883) remains available.
 
 ```bash
 # Run one task on both datasets
